@@ -1,0 +1,7 @@
+/* Tailwind base */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small UI touches */
+.table thead th { font-weight: 600; }
